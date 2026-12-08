@@ -1,0 +1,6 @@
+{
+  "name": "ASIF RANA",
+  "description": "Multi-category activity dashboard and tracker with reports, visual flow map, multi-language support, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
